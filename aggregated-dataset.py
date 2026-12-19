@@ -27,4 +27,4 @@ for item in bios:
             aggregated_data.loc[len(aggregated_data)] = [temp_df.loc[i, 'name'], temp_df.loc[i, 'party'], temp_df.loc[i, 'bio'], year_range]
 
 print(aggregated_data)
-aggregated_data.to_csv('primary-dataset.csv', index=False)
+aggregated_data.to_csv('dataset-builder/primary-dataset.csv', index=False)

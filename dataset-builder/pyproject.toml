@@ -1,7 +1,7 @@
 [project]
 name = "dataset-builder"
 version = "0.1.0"
-description = "Add your description here"
+description = "LLM coding of Michigan House biographies into structured fields"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [

@@ -49,7 +49,7 @@ def main() -> None:
         df = pd.read_csv(CHECKPOINT_PATH)
         print(f"Resuming from {CHECKPOINT_PATH}")
     else:
-        df = pd.read_csv('/Users/quantumapple/Desktop/Summer Research/Bobby/dataset-builder/primary-dataset.csv')
+        df = pd.read_csv('primary-dataset.csv')
         for col in DERIVED_COLUMNS:
             df[col] = pd.NA
 

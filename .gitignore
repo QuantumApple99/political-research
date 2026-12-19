@@ -1,0 +1,8 @@
+__pycache__/
+.venv/
+.env
+rep-bios/
+manuals/
+csv-bios/
+dataset-builder/checkpoint-dataset.csv
+.DS_Store
